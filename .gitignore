@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+reports/*
+!reports/summary.json
+!reports/benchmark_results.json
+data/golden_set.jsonl
